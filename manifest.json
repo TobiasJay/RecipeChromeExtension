@@ -1,0 +1,19 @@
+{
+"manifest_version": 3,
+"name": "Voice Chef — Recipe Voice Scroller",
+"version": "1.0.0",
+"description": "Use voice commands (wake word: 'hey chef') to scroll to recipe steps and ingredients in WPRM recipe templates.",
+"permissions": ["activeTab", "scripting"],
+"host_permissions": ["<all_urls>"],
+"content_scripts": [
+{
+"matches": ["<all_urls>"],
+"js": ["content.js"],
+"css": ["styles.css"],
+"run_at": "document_idle"
+}
+],
+"icons": {
+"48": "icons/icon48.png"
+}
+}
